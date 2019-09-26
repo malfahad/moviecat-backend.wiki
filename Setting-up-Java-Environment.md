@@ -7,6 +7,7 @@ An env file needs to be created for storing secret credentials.
 In the file, add:
 
 `export MOVIECAT_DATABASE_USER=the_moviecat_db_user`
+
 `export MOVIECAT_DATABASE_PASSWORD=the_moviecat_db_password`
 
 Save the file.
