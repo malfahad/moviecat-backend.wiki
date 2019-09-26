@@ -10,13 +10,19 @@ In the file, add:
 
 `export MOVIECAT_DATABASE_PASSWORD=the_moviecat_db_password`
 
+`export MOVIECAT_DATABASE_HOST=the_moviecat_db_ip_address`
+
+`export MOVIECAT_DATABASE_PORT=the_moviecat_db_port`
+
 Save the file.
 
 Run:
 
 `source ~/.credentials.env`
 
-This will export the contents as environment variables for that login instance.
+This will export the contents as environment variables for the terminal session.
+
+[Alternatively, store these directly into the OS provided environment variables to be persistent across system restarts]
 
 
 **# Configuration file:**
